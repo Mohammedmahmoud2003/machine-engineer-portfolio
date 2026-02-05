@@ -1,0 +1,114 @@
+syntax = "proto3";
+
+package machine.engineer;
+
+import "machine_engineer.proto";
+
+option go_package = "github.com/yourorg/machine-engineer/pb;pb";
+option java_multiple_files = true;
+option java_package = "com.yourorg.machine.engineer.pb";
+
+// Service for managing machine engineer profiles
+service MachineEngineerService {
+  // Create a new engineer profile
+  rpc CreateEngineer(CreateEngineerRequest) returns (CreateEngineerResponse);
+  
+  // Get engineer profile by ID
+  rpc GetEngineer(GetEngineerRequest) returns (GetEngineerResponse);
+  
+  // Update engineer profile
+  rpc UpdateEngineer(UpdateEngineerRequest) returns (UpdateEngineerResponse);
+  
+  // Delete engineer profile
+  rpc DeleteEngineer(DeleteEngineerRequest) returns (DeleteEngineerResponse);
+  
+  // List all engineers
+  rpc ListEngineers(ListEngineersRequest) returns (ListEngineersResponse);
+  
+  // Search engineers by criteria
+  rpc SearchEngineers(SearchEngineersRequest) returns (SearchEngineersResponse);
+}
+
+// Request to create a new engineer
+message CreateEngineerRequest {
+  string first_name = 1;
+  string last_name = 2;
+  string email = 3;
+  string phone = 4;
+  string department = 5;
+  string designation = 6;
+  string specialization = 7;
+}
+
+// Response for create engineer
+message CreateEngineerResponse {
+  MachineEngineer engineer = 1;
+  string message = 2;
+}
+
+// Request to get engineer by ID
+message GetEngineerRequest {
+  string engineer_id = 1;
+}
+
+// Response for get engineer
+message GetEngineerResponse {
+  MachineEngineer engineer = 1;
+  bool found = 2;
+}
+
+// Request to update engineer
+message UpdateEngineerRequest {
+  string engineer_id = 1;
+  MachineEngineer engineer = 2;
+}
+
+// Response for update engineer
+message UpdateEngineerResponse {
+  MachineEngineer engineer = 1;
+  string message = 2;
+}
+
+// Request to delete engineer
+message DeleteEngineerRequest {
+  string engineer_id = 1;
+}
+
+// Response for delete engineer
+message DeleteEngineerResponse {
+  bool success = 1;
+  string message = 2;
+}
+
+// Request to list all engineers
+message ListEngineersRequest {
+  int32 page = 1;
+  int32 page_size = 2;
+  string status = 3; // Optional filter by status
+}
+
+// Response for list engineers
+message ListEngineersResponse {
+  repeated MachineEngineer engineers = 1;
+  int32 total_count = 2;
+  int32 page = 3;
+  int32 page_size = 4;
+}
+
+// Request to search engineers
+message SearchEngineersRequest {
+  string query = 1; // Search by name, email, or skills
+  string department = 2;
+  string specialization = 3;
+  string status = 4;
+  int32 min_experience = 5;
+  int32 max_experience = 6;
+  int32 page = 7;
+  int32 page_size = 8;
+}
+
+// Response for search engineers
+message SearchEngineersResponse {
+  repeated MachineEngineer engineers = 1;
+  int32 total_count = 2;
+}

@@ -1,0 +1,19 @@
+{
+  "name": "machine-engineer-backend",
+  "version": "1.0.0",
+  "description": "Backend API for Machine Engineer Profile Management System",
+  "main": "src/server.js",
+  "type": "module",
+  "scripts": {
+    "start": "\"C:\\Program Files\\nodejs\\node.exe\" src/server.js",
+    "dev": "nodemon src/server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "uuid": "^9.0.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}

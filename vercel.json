@@ -1,0 +1,10 @@
+{
+  "buildCommand": "npm run build",
+  "outputDirectory": "frontend/dist",
+  "functions": {
+    "backend/**/*.js": {
+      "memory": 1024,
+      "timeout": 30
+    }
+  }
+}

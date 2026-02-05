@@ -1,0 +1,91 @@
+[
+  {
+    "id": "engineer-001",
+    "first_name": "Ahmed",
+    "last_name": "Hassan",
+    "email": "ahmed.hassan@company.com",
+    "phone": "+1-555-0101",
+    "date_of_birth": "1985-06-15",
+    "address": "123 Engineering St",
+    "city": "Cairo",
+    "state": "Cairo",
+    "postal_code": "11511",
+    "country": "Egypt",
+    "employee_id": "EMP-2024-001",
+    "department": "Manufacturing",
+    "designation": "Senior Machine Engineer",
+    "specialization": "CNC Machines & Automation",
+    "years_of_experience": 15,
+    "education": [
+      {
+        "institution": "Cairo University",
+        "degree": "Bachelor of Science",
+        "field_of_study": "Mechanical Engineering",
+        "graduation_year": "2009",
+        "grade": "A"
+      }
+    ],
+    "certifications": [
+      {
+        "certification_name": "CNC Machine Programming",
+        "issuing_organization": "International Manufacturing Institute",
+        "issue_date": "2015-03-20",
+        "expiration_date": "2027-03-20",
+        "credential_id": "CERT-CNC-2015",
+        "credential_url": "https://example.com/cert/cnc-2015"
+      }
+    ],
+    "technical_skills": [
+      "CNC Programming",
+      "AutoCAD",
+      "SolidWorks",
+      "Machine Maintenance",
+      "Quality Control",
+      "Hydraulics",
+      "PLC Systems"
+    ],
+    "soft_skills": [
+      "Team Leadership",
+      "Problem Solving",
+      "Training & Mentoring",
+      "Communication"
+    ],
+    "hire_date": "2009-08-15",
+    "status": "ACTIVE",
+    "reporting_manager": "Mr. Ibrahim",
+    "preferred_contact_method": "EMAIL",
+    "available_for_overtime": true,
+    "profile_picture_url": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=400&fit=crop",
+    "cover_image_url": "https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?w=1200&h=400&fit=crop",
+    "bio": "Senior Machine Engineer with 15 years of experience in CNC machines, automation, and manufacturing systems. Specialized in optimizing production efficiency and leading technical teams.",
+    "languages": [
+      "Arabic",
+      "English",
+      "French"
+    ],
+    "work_photos": [
+      {
+        "id": "photo-001",
+        "title": "CNC Machine Assembly",
+        "description": "Assembly and installation of industrial CNC milling machine at production facility",
+        "photo_url": "https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?w=600&h=400&fit=crop",
+        "project_name": "Desert Manufacturing Plant Expansion",
+        "date": "2024-01-15",
+        "category": "INSTALLATION"
+      },
+      {
+        "id": "photo-004",
+        "title": "Machine Repair & Recalibration",
+        "description": "Complete overhaul and recalibration of a 5-axis CNC machine",
+        "photo_url": "https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?w=600&h=400&fit=crop",
+        "project_name": "Equipment Upgrade Initiative",
+        "date": "2024-01-28",
+        "category": "REPAIR"
+      }
+    ],
+    "created_at": "2024-01-10T08:00:00Z",
+    "updated_at": "2026-02-05T21:44:02.058Z",
+    "created_by": "admin",
+    "updated_by": "admin"
+  }
+]

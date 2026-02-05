@@ -1,0 +1,94 @@
+syntax = "proto3";
+
+package machine.engineer;
+
+option go_package = "github.com/yourorg/machine-engineer/pb;pb";
+option java_multiple_files = true;
+option java_package = "com.yourorg.machine.engineer.pb";
+
+// Education details
+message Education {
+  string institution = 1;
+  string degree = 2;
+  string field_of_study = 3;
+  string graduation_year = 4;
+  string grade = 5;
+}
+
+// Certification details
+message Certification {
+  string certification_name = 1;
+  string issuing_organization = 2;
+  string issue_date = 3;
+  string expiration_date = 4; // Empty if no expiration
+  string credential_id = 5;
+  string credential_url = 6;
+}
+
+// Work photo/project information - gallery item for each project or work
+message WorkPhoto {
+  string id = 1;
+  string title = 2;
+  string description = 3;
+  string photo_url = 4;
+  string project_name = 5;
+  string date = 6;
+  string category = 7; // PROJECT, MAINTENANCE, INSTALLATION, REPAIR, etc.
+}
+
+// MachineEngineer represents a machine engineer's profile with personal and professional information
+message MachineEngineer {
+  // Unique identifier for the engineer
+  string id = 1;
+  
+  // Personal Information
+  string first_name = 2;
+  string last_name = 3;
+  string email = 4;
+  string phone = 5;
+  string date_of_birth = 6;
+  string address = 7;
+  string city = 8;
+  string state = 9;
+  string postal_code = 10;
+  string country = 11;
+  
+  // Professional Information
+  string employee_id = 12;
+  string department = 13;
+  string designation = 14;
+  string specialization = 15;
+  int32 years_of_experience = 16;
+  
+  // Education and Certifications
+  repeated Education education = 17;
+  repeated Certification certifications = 18;
+  
+  // Skills
+  repeated string technical_skills = 19;
+  repeated string soft_skills = 20;
+  
+  // Employment Details
+  string hire_date = 21;
+  string status = 22; // ACTIVE, INACTIVE, ON_LEAVE
+  string reporting_manager = 23;
+  
+  // Contact Preferences
+  string preferred_contact_method = 24; // EMAIL, PHONE, SMS
+  bool available_for_overtime = 25;
+  
+  // Photos and Media
+  string profile_picture_url = 26;
+  string cover_image_url = 27;
+  repeated WorkPhoto work_photos = 28;
+  
+  // Additional Information
+  string bio = 29;
+  repeated string languages = 30;
+  
+  // Metadata
+  string created_at = 31;
+  string updated_at = 32;
+  string created_by = 33;
+  string updated_by = 34;
+}
